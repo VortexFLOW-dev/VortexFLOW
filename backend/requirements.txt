@@ -1,12 +1,12 @@
-fastapi==0.162.0
+fastapi==0.165.0
 uvicorn[standard]==0.54.0
 pydantic==2.14.4
 pydantic-settings==2.16.3
 sqlalchemy[asyncio]==2.1.9
 alembic==1.20.1
 asyncpg==0.32.0
-redis[hiredis]==8.1.0
-httpx==0.28.1
+redis[hiredis]==8.2.0
+httpx==0.29.0
 python-jose[cryptography]==3.5.0
 bcrypt==5.0.0
 python-multipart==0.0.34
@@ -16,12 +16,12 @@ msal==1.39.0
 cryptography==50.0.2
 ldap3==2.9.1
 python3-saml==1.16.0
-email-validator==2.3.0
+email-validator==2.4.0
 slowapi==0.1.10
 # (authlib removed 2026-06-20 — unused dead dep; generic OIDC uses httpx
 #  directly in auth_oidc.py. Eliminated 9 advisories + supply-chain surface.)
 requests==2.34.2
-websockets==17.3
+websockets==17.4
 # AI assistant (BYO-LLM) — VRL/AI plan B2. anthropic for Claude; openai SDK
 # doubles for OpenAI and any OpenAI-compatible self-hosted endpoint (Ollama/vLLM).
 anthropic==2.3.0
